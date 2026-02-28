@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Admin - View Concerns</title>
+
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600&family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            font-family: Arial, sans-serif;
+        }
+
+        body {
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            background-color: #a8d0e6;
+            position: relative;
+            overflow-x: hidden;
+        }
+
+        /* BACKGROUND OVERLAY FIXED */
+        body::before {
+            content: "";
+            position: fixed; /* changed from absolute */
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background-image: url('fieldbg.jpg');
+            background-size: cover;
+            background-position: center;
+            opacity: 0.1;
+            z-index: -1; /* move it BEHIND everything */
+            pointer-events: none; /* prevent blocking clicks */
+        }
+
+        /* Make sure content is above background */
+        header, main, footer {
+            position: relative;
+            z-index: 1;
+        }
+
+        main {
+            flex: 1;
+            display: flex;
+            justify-content: center;
+            padding: 40px 20px;
+        }
+
+        .container {
+            width: 400px;
+            padding: 30px 25px;
+            border-radius: 15px;
+            background-color: #ffffff;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+        }
+
+        h2, h3 {
+            text-align: center;
+            color: #333;
+            margin-bottom: 15px;
+        }
+
+        button {
+            padding: 8px 12px;
+            margin-top: 10px;
+            border: none;
+            border-radius: 6px;
+            background-color: #29ce52;
+            color: white;
+            font-weight: bold;
+            cursor: pointer;
+            transition: background-color 0.3s ease;
+        }
+
+        button:hover {
+            background-color: #1d5752;
+        }
+
+        #messageList .card {
+            background-color: #f0f4f8;
+            border-radius: 10px;
+            padding: 12px;
+            margin-bottom: 10px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.05);
+        }
+
+        #messageList .card strong {
+            display: block;
+            margin-bottom: 5px;
+            color: #333;
+        }
+
+        #messageList .card p {
+            margin: 2px 0;
+            color: #555;
+        }
+    </style>
+</head>
+
+<body onload="checkAdmin()">
+
+<!-- SAME ADMIN NAVBAR -->
+<header>
+    <div class="logo">
+        <img src="QP_TM.png" alt="School Logo">
+    </div>
+
+    <nav>
+        <div class="nav-left">
+            <a href="adminhome.html"><img src="home.svg" alt="Home"></a>
+            <a href="adminhome.html#contents"><img src="contents.svg" alt="Contents"></a>
+
+            <a href="admin.html" class="message-btn">
+                <img src="message.svg" alt="Concerns">&nbsp;&nbsp;
+                <span>View Concerns</span>
+            </a>
+        </div>
+
+        <a href="#" onclick="logout(event)" class="logout-btn">
+            <img src="logout.svg" alt="Logout">
+        </a>
+    </nav>
+</header>
+
+<main>
+    <div class="container">
+        <h2>Admin Dashboard</h2>
+        <h3>Student Concerns</h3>
+
+        <div id="messageList">
+            <!-- JS will populate message cards -->
+        </div>
+    </div>
+</main>
+
+<footer>
+    <div class="footer-content">
+        <h3 style="color:white">Administration Panel</h3>
+        <p>Manage and respond to student concerns efficiently.</p>
+    </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

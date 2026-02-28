@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Home - School Portal</title>
+
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600&family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body onload="checkAdmin()">
+
+<!-- HEADER / NAVBAR -->
+<header>
+    <div class="logo">
+        <img src="QP_TM.png" alt="School Logo">
+    </div>
+
+    <nav>
+        <div class="nav-left">
+            <a href="#home"><img src="home.svg" alt="Home"></a>
+            <a href="#contents"><img src="contents.svg" alt="Contents"></a>
+
+            <!-- ADMIN VERSION -->
+            <a href="admin.html" class="message-btn">
+                <img src="message.svg" alt="Concerns">&nbsp;&nbsp;
+                <span>View Concerns</span>
+            </a>
+        </div>
+
+        <a href="#" onclick="logout(event)" class="logout-btn">
+            <img src="logout.svg" alt="Logout">
+        </a>
+    </nav>
+</header>
+
+<!-- MAIN CONTENT -->
+<main>
+    <!-- Section 1 -->
+    <section class="section section-hero" id="home">
+        <h1>Welcome, Administrator</h1>
+        <p>Manage student concerns and stay updated with school information.</p>
+        <img src="RNHS.png" alt="School Image">
+    </section>
+
+    <!-- Section 2 -->
+    <section class="section section-about" id="about">
+        <h2>School Overview</h2>
+        <p>As an administrator, you have access to student concerns and communication tools to ensure smooth coordination and efficient school management.</p>
+        <img src="grandstand.jpg" alt="School Image">
+        <p>Monitor updates, review messages, and respond to student concerns effectively through the portal.</p>
+    </section>
+
+    <!-- Section 3 -->
+    <section class="section section-contents" id="contents">
+        <h2>Administration Panel</h2>
+        <p>Click “View Concerns” to access student messages. You can approve, reject, or review submitted concerns.</p>
+        <img src="field.jpg" alt="Event Image">
+        <p>This portal ensures organized communication between students and administration.</p>
+    </section>
+</main>
+
+<!-- FOOTER -->
+<footer>
+    <div class="footer-content">
+        <h3>Administration Portal</h3>
+        <p>Efficient communication and structured management for a better school system.</p>
+    </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

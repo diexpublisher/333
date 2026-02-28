@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600&family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+    <title>Student Portal Login</title>
+    <style>
+        /* Reset default styles */
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            font-family: 'Poppins', 'Montserrat', sans-serif;
+        }
+
+        body {
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center; /* vertical center */
+            align-items: center;     /* horizontal center */
+            background-color: #a8d0e6; /* pastel blue */
+            position: relative;
+            padding: 20px;
+        }
+
+        /* Background photo overlay */
+        body::before {
+            content: "";
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background-image: url('fieldbg.jpg');
+            background-size: cover;
+            background-position: center;
+            opacity: 0.1;
+            z-index: 0;
+        }
+
+        .container {
+            position: relative;
+            z-index: 1; /* stay above background */
+            width: 100%;
+            max-width: 600px;
+            padding: 30px 25px;
+            background-color: white;
+            border-radius: 40px;
+            border: 5px solid rgb(255, 255, 255);
+            box-shadow: rgba(0, 0, 0, 0.548) 0px 30px 30px -20px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+
+        h1 {
+            text-align: center;
+            color: #333;
+            font-size: 30px;
+            margin-bottom: 20px;
+        }
+
+        h2 {
+            text-align: center;
+            margin: 10px 0 5px;
+            color: #333;
+            font-size: 20px;
+        }
+
+        input {
+            width: 100%;
+            padding: 12px;
+            margin: 8px 0;
+            border: 1px solid #ccc;
+            border-radius: 12px;
+            font-size: 12px;
+        }
+
+        button {
+            font-size: 15px;
+            width: 100%;
+            padding: 12px;
+            margin: 12px 0;
+            border: none;
+            border-radius: 8px;
+            background-color: #29ce52;
+            color: white;
+            font-weight: bold;
+            cursor: pointer;
+            transition: background-color 0.3s ease;
+        }
+
+        button:hover {
+            background-color: #1d5752;
+        }
+
+        p {
+            text-align: center;
+            color: red;
+            font-size: 10px;
+            margin-top: 5px;
+        }
+
+        .s1 {
+            font-size: 15px;
+            width: 100%;
+            padding: 12px;
+            margin: 12px 0;
+            border: none;
+            border-radius: 8px;
+            background-color: #2963ce;
+            color: white;
+            font-weight: bold;
+            cursor: pointer;
+            transition: background-color 0.3s ease;
+
+        }
+
+        .s1:hover {
+            background-color: #265294;
+        }
+
+        .p1 {
+            text-align: center;
+            color: rgb(18, 86, 163);
+            font-weight:bold;
+            font-size: 15px;
+            margin-top: 5px;
+
+        }
+
+        hr {
+            margin: 5px 0;
+            border: none;
+            border-top: 1px solid #ccc;
+            width: 80%;
+        }
+
+        img {
+            max-width: 100%;
+            height: auto;
+            margin-bottom: 20px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <img src="QP_TM.png" alt="School Logo">
+        
+        <h1>Welcome to Romblon National High School!</h1>
+        
+        <hr>
+
+        <h2>Login</h2>
+        <input type="text" id="username" placeholder="Username">
+        <input type="password" id="password" placeholder="Password">
+        <button onclick="login()">Login</button>
+        <p id="error"></p>
+
+        <hr>
+<p class="p1">Don't have an account yet?</p>
+        <h2>Create a New Profile</h2>
+        <a href="su-tab.html"><button class="s1">Create an Account</button></a>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
